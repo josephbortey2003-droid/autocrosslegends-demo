@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>AutoCross Legends | Car Rental &amp; Sales in Accra</title>
+<meta name="description" content="AutoCross Legends: car rental and sales on Nma Street, Accra. All classes of vehicles: SUVs, saloons, vans and buses. Rent and save up to 50%. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Theme taken from THEIR WhatsApp catalogue flyer: navy emblem + wordmark, sunset sky (yellow → orange),
+   dark teal-grey mountains, red "50%". Logo redrawn as SVG from the flyer. Layout grows from Cartelle
+   (framed hero, fleet rail, numbered promises, labelled tiles). Single light theme. */
+:root {
+  --navy: #23466f;
+  --navy-deep: #152c49;
+  --sun: #fbe376;
+  --amber: #f6b443;
+  --orange: #ec8a1c;
+  --red: #c60101;
+  --ridge: #455950;
+  --ridge-dark: #2f3f39;
+  --cream: #fffaf0;
+  --paper: #ffffff;
+  --ink: #17202b;
+  --mute: #5d6672;
+  --line: #ece4d3;
+  --head: "Montserrat", "Segoe UI", system-ui, sans-serif;
+  --text: "Inter", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--cream); color: var(--ink); font: 400 16px/1.6 var(--text); }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.wrap { max-width: 1220px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3, .brand, .btn, .eyebrow { font-family: var(--head); }
+
+.demo { background: var(--navy-deep); color: #fff; font-size: 13px; text-align: center; padding-block: 8px; }
+
+/* header */
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
+.brand img { width: 46px; height: 42px; }
+.brand b { display: block; font-weight: 800; font-size: 17px; letter-spacing: .14em; line-height: 1.05; }
+.brand b i { font-style: normal; color: var(--orange); }
+.brand small { display: block; font-weight: 600; font-size: 11px; letter-spacing: .32em; }
+.top nav { display: flex; gap: 26px; font-weight: 600; font-size: 14px; color: var(--navy); }
+.top nav a { text-decoration: none; }
+.top nav a:hover { color: var(--orange); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: 14px; letter-spacing: .04em; padding: 13px 22px; border-radius: 999px; border: 2px solid var(--navy); background: var(--navy); color: #fff; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--orange); border-color: var(--orange); }
+.btn.ghost { background: transparent; color: var(--navy); }
+.btn.ghost:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+.btn.sun { background: var(--sun); border-color: var(--sun); color: var(--navy-deep); }
+.btn.sun:hover { background: #fff; border-color: #fff; }
+
+/* hero: their sunset + mountains */
+.hero { position: relative; overflow: hidden; border-radius: 28px; background: linear-gradient(180deg, #fdf3c4 0%, var(--sun) 28%, var(--amber) 62%, var(--orange) 100%); min-height: 640px; isolation: isolate; }
+.sunball { position: absolute; width: 340px; height: 340px; border-radius: 50%; left: 50%; top: 52%; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255,255,255,.9), rgba(255,240,180,.55) 40%, rgba(255,240,180,0) 70%); z-index: -1; animation: glow 6s ease-in-out infinite alternate; }
+@keyframes glow { to { transform: translate(-50%, -54%) scale(1.08); } }
+.ridges { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 46%; z-index: -1; }
+.hero .copy { position: relative; text-align: center; padding: 56px 20px 0; color: var(--navy-deep); }
+.tag { display: inline-block; font: 700 12px/1 var(--head); letter-spacing: .22em; text-transform: uppercase; background: rgba(255,255,255,.65); padding: 8px 14px; border-radius: 999px; }
+.hero h1 { font-weight: 800; font-size: clamp(40px, 6.4vw, 84px); line-height: .98; letter-spacing: -.02em; margin: 18px 0 12px; color: var(--navy-deep); text-wrap: balance; }
+.hero p { max-width: 50ch; margin: 0 auto 24px; font-size: 18px; color: #3a3324; }
+.hero .ctas { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.deal { position: absolute; right: 40px; top: 300px; z-index: 2; width: 150px; height: 150px; border-radius: 50%; background: #fff; box-shadow: 0 16px 40px rgba(120,60,0,.25); display: grid; place-content: center; text-align: center; transform: rotate(8deg); }
+.deal small { font: 600 13px/1.1 var(--head); color: var(--navy); }
+.deal b { font: 800 52px/1 var(--head); color: var(--red); letter-spacing: -.03em; }
+.deal b sup { font-size: 24px; }
+.parked { position: relative; display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 18px; align-items: end; max-width: 980px; margin: 40px auto 0; padding: 0 24px 36px; }
+.parked figure { margin: 0; background: #fff; padding: 8px; border-radius: 18px; box-shadow: 0 22px 50px rgba(20,30,40,.35); }
+.parked img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 62%; border-radius: 12px; }
+.parked figure:nth-child(2) img { aspect-ratio: 4 / 3.3; }
+.parked figcaption { font: 700 13px/1 var(--head); color: var(--navy); padding: 10px 4px 2px; display: flex; justify-content: space-between; }
+.parked figcaption span { color: var(--mute); font-weight: 600; }
+.rating { position: absolute; left: 34px; top: 34px; background: var(--navy-deep); color: #fff; font: 600 13px/1 var(--head); padding: 10px 14px; border-radius: 999px; }
+.rating b { color: var(--sun); }
+
+section { padding-block: 96px; }
+.eyebrow { display: block; font-weight: 700; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+h2 { font-weight: 800; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -.02em; margin: 0; color: var(--navy-deep); text-wrap: balance; }
+.sub { color: var(--mute); margin: 10px 0 0; max-width: 54ch; }
+.head { display: flex; justify-content: space-between; align-items: end; gap: 18px; flex-wrap: wrap; margin-bottom: 30px; }
+
+/* classes */
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.chips button { font: 600 14px/1 var(--head); padding: 11px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: #fff; color: var(--navy); cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.fleet { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.car { background: #fff; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+.car[hidden] { display: none; }
+.car .pic { aspect-ratio: 4 / 3; background: var(--cream); overflow: hidden; }
+.car .pic img { width: 100%; height: 100%; object-fit: cover; }
+.car .pic.ask { display: grid; place-items: center; background: linear-gradient(180deg, var(--sun), var(--amber)); color: var(--navy-deep); text-align: center; padding: 16px; }
+.car .pic.ask svg { display: block; width: 86px; height: 56px; margin: 0 auto 8px; }
+.car .pic.ask span { font: 700 13px/1.2 var(--head); }
+.car .body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.car .cls { font: 700 11px/1 var(--head); letter-spacing: .18em; text-transform: uppercase; color: var(--orange); }
+.car h3 { font-weight: 700; font-size: 19px; margin: 8px 0 4px; color: var(--navy-deep); }
+.car p { color: var(--mute); font-size: 14px; margin: 0 0 14px; }
+.car .btn { margin-top: auto; align-self: flex-start; padding: 10px 18px; font-size: 13px; }
+
+/* promises */
+.promises { background: var(--navy-deep); color: #fff; padding-block: 80px; position: relative; overflow: hidden; }
+.promises .ridges { height: 60%; opacity: .25; }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; position: relative; }
+.three b { font: 800 44px/1 var(--head); color: var(--sun); }
+.three h3 { font-size: 20px; font-weight: 700; margin: 14px 0 6px; }
+.three p { color: #c9d3df; margin: 0; max-width: 34ch; }
+
+/* ways to rent */
+.ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.way { position: relative; border-radius: 22px; padding: 28px; min-height: 220px; text-decoration: none; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+.way:nth-child(1) { background: var(--sun); color: var(--navy-deep); }
+.way:nth-child(2) { background: var(--orange); color: #fff; }
+.way:nth-child(3) { background: var(--navy); color: #fff; }
+.way b { font: 800 clamp(34px, 3.6vw, 48px)/1 var(--head); letter-spacing: -.02em; }
+.way span { margin-top: 8px; opacity: .9; }
+.way::after { content: "→"; position: absolute; top: 22px; right: 26px; font: 700 24px/1 var(--head); transition: transform .2s; }
+.way:hover::after { transform: translateX(6px); }
+
+/* sales */
+.sales { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 40px; }
+.sales ul { list-style: none; padding: 0; margin: 18px 0 24px; display: grid; gap: 10px; }
+.sales li { padding-left: 30px; position: relative; }
+.sales li::before { content: ""; position: absolute; left: 0; top: .35em; width: 16px; height: 16px; border-radius: 50%; background: var(--orange); box-shadow: inset 0 0 0 4px #fff, 0 0 0 1.5px var(--orange); }
+.sales img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; }
+
+/* reviews */
+.score { display: flex; align-items: baseline; gap: 14px; margin-bottom: 26px; }
+.score b { font: 800 64px/1 var(--head); color: var(--navy-deep); }
+.score i { font-style: normal; color: var(--orange); font-size: 22px; letter-spacing: 2px; }
+.score span { color: var(--mute); }
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+blockquote { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+blockquote p { margin: 0; font-size: 17px; line-height: 1.5; }
+blockquote cite { font: 600 13px/1 var(--head); font-style: normal; color: var(--navy); }
+
+/* booking */
+.book { background: linear-gradient(160deg, var(--navy-deep), var(--navy)); color: #fff; border-radius: 28px; padding: 48px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 48px; }
+.book h2 { color: #fff; }
+.book .sub { color: #c9d3df; }
+form.req { display: grid; gap: 14px; }
+.req label { display: grid; gap: 6px; font: 600 13px/1 var(--head); letter-spacing: .04em; color: #e6ecf3; }
+.req input, .req select, .req textarea { font: 400 16px/1.4 var(--text); padding: 13px 14px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.96); color: var(--ink); border-radius: 12px; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.req .btn { justify-self: start; }
+
+/* visit */
+.visit { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.addr { font: 700 24px/1.2 var(--head); color: var(--navy-deep); margin: 16px 0 6px; }
+.note { color: var(--mute); font-size: 15px; margin: 0; }
+.hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hours td { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.hours td:last-child { text-align: right; color: var(--mute); }
+.hours tr.today td { font-weight: 700; color: var(--navy-deep); }
+.hours tr.today td:first-child::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); margin-right: 9px; vertical-align: middle; }
+.acts { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+
+footer { background: var(--navy-deep); color: #c9d3df; padding-block: 36px 110px; font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+footer .brand { color: #fff; }
+
+.dock { position: fixed; left: 0; right: 0; bottom: 0; display: none; gap: 8px; padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); background: rgba(255,250,240,.95); backdrop-filter: blur(8px); border-top: 1px solid var(--line); z-index: 5; }
+.dock .btn { flex: 1; }
+
+@media (max-width: 1100px) { .fleet { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .fleet { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 900px) {
+  .top nav { display: none; }
+  .hero { min-height: 0; border-radius: 22px; }
+  .hero .copy { padding-top: 70px; }
+  .deal { width: 84px; height: 84px; right: 12px; top: 10px; bottom: auto; }
+  .deal b { font-size: 28px; } .deal b sup { font-size: 13px; } .deal small { font-size: 9px; }
+  .rating { left: 14px; top: 14px; font-size: 12px; padding: 8px 11px; }
+  .parked { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding: 0 20px 28px; margin-top: 28px; scrollbar-width: none; }
+  .parked::-webkit-scrollbar { display: none; }
+  .parked figure { flex: 0 0 78%; scroll-snap-align: center; }
+  .three, .ways, .quotes, .sales, .book, .visit { grid-template-columns: 1fr; }
+  .sales, .book { padding: 28px 22px; }
+  section { padding-block: 64px; }
+  .dock { display: flex; }
+}
+@media (max-width: 560px) { .fleet { grid-template-columns: 1fr; } .row2 { grid-template-columns: 1fr; } .hero .copy { padding-top: 112px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="demo">Demo website made for AutoCross Legends. Prices and final details to be confirmed by you.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" id="top" aria-label="AutoCross Legends home"><img src="img/logo.svg" alt="" width="46" height="42"><span><b>AUT<i>O</i>CROSS</b><small>LEGENDS</small></span></a>
+    <nav aria-label="Sections"><a href="#fleet">Our vehicles</a><a href="#ways">Ways to rent</a><a href="#sales">Buy a car</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+    <a class="btn" href="#book">Book now</a>
+  </header>
+
+  <div class="hero">
+    <div class="sunball" aria-hidden="true"></div>
+    <svg class="ridges" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 170 L120 110 L220 150 L340 60 L470 150 L560 120 L680 40 L820 150 L930 100 L1050 160 L1200 90 L1200 300 L0 300 Z" fill="#6f7d68" opacity=".55"/>
+      <path d="M0 210 L150 150 L260 200 L400 120 L520 210 L640 160 L760 220 L900 140 L1030 210 L1200 150 L1200 300 L0 300 Z" fill="#455950"/>
+      <path d="M0 255 L180 225 L330 260 L520 230 L700 265 L880 232 L1040 262 L1200 238 L1200 300 L0 300 Z" fill="#2f3f39"/>
+    </svg>
+    <span class="rating"><b>★ 5.0</b> · 44 Google reviews</span>
+    <div class="deal" aria-label="Rent and save up to 50 percent"><small>Rent &amp; save<br>up to</small><b>50<sup>%</sup></b></div>
+    <div class="copy">
+      <span class="tag">#1 Car Rentals in Ghana</span>
+      <h1>All classes of vehicles.<br>One trusted team.</h1>
+      <p>SUVs, saloons, vans and buses for rent, plus cars for sale. Picked up on Nma Street, Accra.</p>
+      <div class="ctas"><a class="btn" href="#book">Book a vehicle</a><a class="btn ghost" href="tel:+233245700045">Call 024 570 0045</a></div>
+    </div>
+    <div class="parked">
+      <figure><img src="img/accord.webp" alt="White Honda Accord from the AutoCross Legends fleet" width="780" height="1040"><figcaption>Honda Accord <span>Saloon</span></figcaption></figure>
+      <figure><img src="img/rangerover.webp" alt="Grey Range Rover Sport from the AutoCross Legends fleet" width="780" height="1040"><figcaption>Range Rover Sport <span>SUV</span></figcaption></figure>
+      <figure><img src="img/camry.webp" alt="Black Toyota Camry XLE from the AutoCross Legends fleet" width="720" height="540"><figcaption>Toyota Camry XLE <span>Saloon</span></figcaption></figure>
+    </div>
+  </div>
+</div>
+
+<section id="fleet">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">our vehicles</span><h2>Pick the right ride</h2><p class="sub">From a saloon for a meeting to a bus for the whole family. Tell us what you need and we'll match it.</p></div>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by class">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="suv">SUVs</button>
+      <button type="button" aria-pressed="false" data-f="saloon">Saloons</button>
+      <button type="button" aria-pressed="false" data-f="van">Vans &amp; buses</button>
+    </div>
+    <div class="fleet" id="fleetGrid">
+      <article class="car" data-c="suv"><div class="pic"><img src="img/rangerover.webp" alt="Range Rover Sport" loading="lazy"></div><div class="body"><span class="cls">SUV · Luxury</span><h3>Range Rover Sport</h3><p>Comfort and presence for business, weddings and VIP trips.</p><button class="btn" type="button" data-car="Range Rover Sport">Book this</button></div></article>
+      <article class="car" data-c="saloon"><div class="pic"><img src="img/accord.webp" alt="Honda Accord" loading="lazy"></div><div class="body"><span class="cls">Saloon</span><h3>Honda Accord</h3><p>Smooth, economical and easy to drive around the city.</p><button class="btn" type="button" data-car="Honda Accord">Book this</button></div></article>
+      <article class="car" data-c="saloon"><div class="pic"><img src="img/camry.webp" alt="Toyota Camry XLE" loading="lazy"></div><div class="body"><span class="cls">Saloon</span><h3>Toyota Camry XLE</h3><p>A reliable favourite for daily and weekly hire.</p><button class="btn" type="button" data-car="Toyota Camry XLE">Book this</button></div></article>
+      <article class="car" data-c="suv"><div class="pic ask"><div><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 50 L14 30 Q18 22 28 22 L86 22 Q96 22 102 30 L112 40 L112 50 Z" fill="#23466f"/><rect x="22" y="27" width="28" height="12" rx="2" fill="#fbe376"/><rect x="56" y="27" width="30" height="12" rx="2" fill="#fbe376"/><circle cx="32" cy="52" r="9" fill="#152c49"/><circle cx="90" cy="52" r="9" fill="#152c49"/></svg><span>Photos on request</span></div></div><div class="body"><span class="cls">SUV · 4x4</span><h3>Land Cruiser &amp; Prado</h3><p>Big, tough and ready for trips outside Accra.</p><button class="btn" type="button" data-car="Land Cruiser / Prado">Ask about it</button></div></article>
+      <article class="car" data-c="van"><div class="pic ask"><div><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M6 50 L6 24 Q6 18 12 18 L92 18 Q104 18 110 30 L114 40 L114 50 Z" fill="#23466f"/><rect x="14" y="24" width="18" height="12" rx="2" fill="#fbe376"/><rect x="36" y="24" width="18" height="12" rx="2" fill="#fbe376"/><rect x="58" y="24" width="18" height="12" rx="2" fill="#fbe376"/><rect x="80" y="24" width="16" height="12" rx="2" fill="#fbe376"/><circle cx="26" cy="52" r="9" fill="#152c49"/><circle cx="94" cy="52" r="9" fill="#152c49"/></svg><span>Photos on request</span></div></div><div class="body"><span class="cls">Van · Bus</span><h3>Hiace &amp; Coaster</h3><p>Group travel, church trips, funerals and airport runs.</p><button class="btn" type="button" data-car="Van / Bus (Hiace or Coaster)">Ask about it</button></div></article>
+    </div>
+  </div>
+</section>
+
+<div class="promises">
+  <svg class="ridges" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 210 L150 150 L260 200 L400 120 L520 210 L640 160 L760 220 L900 140 L1030 210 L1200 150 L1200 300 L0 300 Z" fill="#fbe376"/></svg>
+  <div class="wrap three">
+    <div><b>01</b><h3>Cars kept in top shape</h3><p>"Their cars very strong and maintained very well," says a customer who rented for five months.</p></div>
+    <div><b>02</b><h3>Rent &amp; save</h3><p>Fair daily rates, and up to 50% off when you rent for longer. Ask about the current deal.</p></div>
+    <div><b>03</b><h3>A team that answers</h3><p>Quick replies, honest advice, and help planning your trip.</p></div>
+  </div>
+</div>
+
+<section id="ways">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">ways to rent</span><h2>As long as you need it</h2></div></div>
+    <div class="ways">
+      <a class="way" href="#book" data-plan="Daily"><b>Daily</b><span>Meetings, events, a day out</span></a>
+      <a class="way" href="#book" data-plan="Weekly"><b>Weekly</b><span>Visiting family, short trips</span></a>
+      <a class="way" href="#book" data-plan="Long-term (monthly)"><b>Long-term</b><span>Months at a time, with the biggest savings</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="sales" style="padding-top:0">
+  <div class="wrap"><div class="sales">
+    <div>
+      <span class="eyebrow">car sales</span>
+      <h2>Looking to buy? We sell cars too.</h2>
+      <p class="sub">AutoCross Legends does car rental and sales. Tell us your budget and the kind of car you want, and we'll show you what's available.</p>
+      <ul>
+        <li>Tell us your budget and the car you have in mind</li>
+        <li>See the car in person on Nma Street</li>
+        <li>Ask us anything before you decide</li>
+      </ul>
+      <a class="btn" href="#book" data-buy>Ask about buying a car</a>
+    </div>
+    <img src="img/camry-rear.webp" alt="Black Toyota Camry XLE, rear view" loading="lazy">
+  </div></div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">reviews</span><h2>What our customers say</h2></div></div>
+    <div class="score"><b>5.0</b><i>★★★★★</i><span>44 reviews on Google</span></div>
+    <div class="quotes">
+      <blockquote><p>"The booking process was seamless, the car was in pristine condition, and the customer service was top-notch."</p><cite>Google review</cite></blockquote>
+      <blockquote><p>"Very responsive and supportive team. I love the discount they give me over the 5 months."</p><cite>Google review · long-term rental</cite></blockquote>
+      <blockquote><p>"Exceptional service and top-notch vehicles! I've never had a better experience with a car company."</p><cite>Naomi · Google review</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book">
+      <div>
+        <span class="eyebrow" style="color:var(--sun)">book on whatsapp</span>
+        <h2>Tell us what you need</h2>
+        <p class="sub">Fill this in and WhatsApp opens with everything written out. We reply with the price and confirm your vehicle.</p>
+        <p class="sub" style="margin-top:18px">Prefer to talk? Call <a href="tel:+233245700045" style="color:#fff"><b>024 570 0045</b></a>.</p>
+      </div>
+      <form class="req" id="req">
+        <label>I want to<select name="mode"><option>Rent a vehicle</option><option>Buy a car</option></select></label>
+        <label>Vehicle<select name="car"><option>Any suitable vehicle</option><option>Range Rover Sport</option><option>Honda Accord</option><option>Toyota Camry XLE</option><option>Land Cruiser / Prado</option><option>Van / Bus (Hiace or Coaster)</option></select></label>
+        <div class="row2" id="rentRow">
+          <label>Pick-up date<input type="date" name="from"></label>
+          <label>Return date<input type="date" name="to"></label>
+        </div>
+        <div class="row2" id="rentRow2">
+          <label>How long<select name="plan"><option>Daily</option><option>Weekly</option><option>Long-term (monthly)</option></select></label>
+          <label>Driver<select name="driver"><option>I'll drive myself</option><option>I'd like a driver</option><option>Not sure yet</option></select></label>
+        </div>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Anything else (optional)<textarea name="extra" rows="2" placeholder="Airport pick-up, trip outside Accra, budget…"></textarea></label>
+        <button class="btn sun" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap visit">
+    <div>
+      <span class="eyebrow">visit us</span>
+      <h2>Find us on Nma Street</h2>
+      <p class="addr">Nma Street, Accra</p>
+      <p class="note">Plus code HQP8+6R · 024 570 0045</p>
+      <div class="acts">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=AutoCross%20Legends%20Nma%20Street%20Accra" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="tel:+233245700045">Call us</a>
+      </div>
+    </div>
+    <table class="hours" aria-label="Opening hours"><tbody id="hoursBody"></tbody></table>
+  </div>
+</section>
+
+<footer><div class="wrap"><a class="brand" href="#top"><img src="img/logo.svg" alt="" width="40" height="36"><span><b>AUT<i>O</i>CROSS</b><small>LEGENDS</small></span></a><span>Car rental &amp; sales · Nma Street, Accra · 024 570 0045</span></div></footer>
+
+<div class="dock">
+  <a class="btn" href="#book">Book now</a>
+  <a class="btn ghost" href="tel:+233245700045">Call</a>
+</div>
+
+<script>
+(() => {
+  // Hours from Google Maps (Accra = UTC). Minutes from midnight.
+  const H = { 0: [840, 1290], 1: [420, 1350], 2: [420, 1350], 3: [420, 1140], 4: [420, 1410], 5: [420, 1410], 6: [600, 1350] };
+  const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const t = mm => { const h = Math.floor(mm / 60), m = mm % 60; return ((h + 11) % 12 + 1) + (m ? ':' + String(m).padStart(2, '0') : '') + (h >= 12 ? ' pm' : ' am'); };
+  const d = new Date().getUTCDay(), body = document.getElementById('hoursBody');
+  for (let i = 1; i <= 7; i++) {
+    const k = i % 7, tr = document.createElement('tr'); if (k === d) tr.className = 'today';
+    const a = document.createElement('td'), b = document.createElement('td');
+    a.textContent = days[k] + (k === d ? ' (today)' : ''); b.textContent = t(H[k][0]) + ' – ' + t(H[k][1]);
+    tr.append(a, b); body.appendChild(tr);
+  }
+
+  // class filter
+  const cards = [...document.querySelectorAll('.car')];
+  document.querySelectorAll('.chips button').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.chips button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+    const f = btn.dataset.f;
+    cards.forEach(c => { c.hidden = f !== 'all' && c.dataset.c !== f; });
+  }));
+
+  // booking
+  const f = document.getElementById('req');
+  const today = new Date().toISOString().slice(0, 10);
+  f.from.min = today; f.to.min = today;
+  f.from.addEventListener('change', () => { f.to.min = f.from.value; });
+  const sync = () => { const buy = f.mode.value === 'Buy a car'; document.getElementById('rentRow').hidden = buy; document.getElementById('rentRow2').hidden = buy; };
+  f.mode.addEventListener('change', sync);
+  const go = () => document.getElementById('book').scrollIntoView({ behavior: 'smooth' });
+  document.querySelectorAll('[data-car]').forEach(b => b.addEventListener('click', () => { f.mode.value = 'Rent a vehicle'; sync(); f.car.value = b.dataset.car; go(); }));
+  document.querySelectorAll('[data-plan]').forEach(a => a.addEventListener('click', () => { f.mode.value = 'Rent a vehicle'; sync(); f.plan.value = a.dataset.plan; }));
+  document.querySelector('[data-buy]').addEventListener('click', () => { f.mode.value = 'Buy a car'; sync(); });
+  const fmt = v => v ? new Date(v + 'T00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) : '';
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    let msg;
+    if (f.mode.value === 'Buy a car') {
+      msg = "Hello AutoCross Legends! I'm interested in buying a car.\n\nCar in mind: " + f.car.value + '\nName: ' + f.name.value;
+      if (f.extra.value) msg += '\nNote: ' + f.extra.value;
+      msg += "\n\nPlease let me know what's available. Thank you!";
+    } else {
+      msg = "Hello AutoCross Legends! I'd like to rent a vehicle.\n\nVehicle: " + f.car.value + '\nHow long: ' + f.plan.value;
+      if (f.from.value) msg += '\nPick-up: ' + fmt(f.from.value);
+      if (f.to.value) msg += '\nReturn: ' + fmt(f.to.value);
+      msg += '\nDriver: ' + f.driver.value + '\nName: ' + f.name.value;
+      if (f.extra.value) msg += '\nNote: ' + f.extra.value;
+      msg += "\n\nPlease let me know the price and if it's available. Thank you!";
+    }
+    window.open('https://wa.me/233245700045?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>
